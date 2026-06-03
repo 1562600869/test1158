@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>中文打字测试</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>中文打字测试</h1>
+
+    <div class="best-records">
+      历史最佳 — 速度：<span id="best-speed">0</span> 字/分钟｜准确率：<span id="best-accuracy">0%</span>
+    </div>
+
+    <div class="info-bar">
+      <span>用时：<span class="value" id="timer">0</span> 秒</span>
+      <span>速度：<span class="value" id="speed">0</span> 字/分钟</span>
+    </div>
+
+    <p class="hint">点击下方文字区域开始输入，计时从第一次按键开始</p>
+
+    <div class="article-box" id="article-box">
+    </div>
+    <input class="hidden-input" id="hidden-input" type="text" autocomplete="off" autofocus>
+
+    <div class="result-panel" id="result-panel">
+      <h2>测试完成</h2>
+      <div class="result-stats">
+        <div class="stat">
+          <div class="label">打字速度</div>
+          <div><span class="num" id="result-speed">0</span> <span class="unit">字/分钟</span></div>
+        </div>
+        <div class="stat">
+          <div class="label">准确率</div>
+          <div><span class="num" id="result-accuracy">0%</span></div>
+        </div>
+      </div>
+      <div class="record-badge" id="record-badge" style="display:none">🎉 新纪录！</div>
+      <br>
+      <button class="btn-restart" id="btn-restart">再来一次</button>
+    </div>
+
+    <div class="chart-section">
+      <h3>最近 15 次成绩</h3>
+      <canvas id="chart-canvas"></canvas>
+    </div>
+  </div>
+
+  <script src="articles.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
